@@ -38,13 +38,13 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for contributi
 
 ## Documentation
 
-The rendered documentation is published at [ibcprotocol.dev/docs](https://ibcprotocol.dev/docs). The sources live in [`docs/`](docs/README.md):
+The documentation is published at [ibcprotocol.dev/docs](https://ibcprotocol.dev/docs); the sources live in [`docs/`](docs/README.md).
 
-- [What is IBC](docs/ibc/01-introduction/01-what-is-ibc.mdx) is a high level overview of what IBC does and what it is for.
-- [How IBC works](docs/ibc/02-how-ibc-works/01-overview.mdx) covers the components that carry one packet between two chains.
-- [IBC CLI](docs/ibc/05-ibc-cli/01-overview.mdx) covers deploying IBC and running the processes that operate it.
+- [What is IBC](https://ibcprotocol.dev/docs/ibc/01-introduction/01-what-is-ibc) is a high level overview of what IBC does and what it is for.
+- [How IBC works](https://ibcprotocol.dev/docs/ibc/02-how-ibc-works/01-overview) covers the components that carry one packet between two chains.
+- [IBC CLI](https://ibcprotocol.dev/docs/ibc/05-ibc-cli/01-overview) covers deploying IBC and running the processes that operate it.
 
-For a high-level explanation of IBC, you can also read [this blog post](https://medium.com/the-interchain-foundation/eli5-what-is-ibc-def44d7b5b4c).
+IBC joined LF Decentralized Trust in November 2026. The announcement, [Advancing open interoperability through IBC’s contribution to LF Decentralized Trust](https://www.lfdecentralizedtrust.org/blog/advancing-open-interoperability-through-ibcs-contribution-to-lf-decentralized-trust), covers what that means for the project and how the protocol works.
 
 ## Community
 
