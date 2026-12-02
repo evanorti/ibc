@@ -50,7 +50,8 @@ IBC joined LF Decentralized Trust in November 2026. The announcement, [Advancing
 
 - [LFDT Discord](https://discord.com/invite/hyperledger) — questions, interoperability requirements, and development discussion happen in `#ibc-general`. It is the best place to reach maintainers.
 - Community calls are monthly and open to anyone; maintainers hold issue triage every two weeks. LF Decentralized Trust hosts both, and times and joining links are posted in the Discord.
-- [Get involved](https://ibcprotocol.dev/get-involved) covers the ways to contribute.
+- [CONTRIBUTING.md](CONTRIBUTING.md) covers how to propose a change, the DCO sign-off every commit needs, and the rules for AI-assisted contributions. [GOVERNANCE.md](GOVERNANCE.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) cover how decisions are made and what is expected of participants.
+- [Get involved](https://ibcprotocol.dev/get-involved) is the overview for newcomers.
 
 ## Releases
 
