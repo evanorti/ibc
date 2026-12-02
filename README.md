@@ -11,7 +11,7 @@
 
 ![banner](./.github/assets/cosmos-ibc-github.jpg)
 
-IBC is an open standard for secure communication between independent networks. It lets ledgers, and the institutions that run them, exchange data and assets directly, without a third-party intermediary in between.
+IBC is an open standard for secure communication between independent networks. It lets networks, ledgers, and institutions exchange data and assets directly, without a third-party intermediary in between.
 
 It is open source and developed in the open as an [LF Decentralized Trust](https://www.lfdecentralizedtrust.org/projects/ibc) project. Full documentation is published at [ibcprotocol.dev/docs](https://ibcprotocol.dev/docs).
 
@@ -48,10 +48,10 @@ IBC joined LF Decentralized Trust in November 2026. The announcement, [Advancing
 
 ## Community
 
-- [LFDT Discord](https://discord.com/invite/hyperledger) — questions, interoperability requirements, and development discussion happen in [`#ibc-general`](https://discord.com/channels/905194001349627914/1572915031832531035). It is the best place to reach maintainers.
-- Community calls are monthly and open to anyone; maintainers hold issue triage every two weeks. LF Decentralized Trust hosts both, and times and joining links are posted in the Discord.
-- [CONTRIBUTING.md](CONTRIBUTING.md) covers how to propose a change, the DCO sign-off every commit needs, and the rules for AI-assisted contributions. [GOVERNANCE.md](GOVERNANCE.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) cover how decisions are made and what is expected of participants.
-- [Get involved](https://ibcprotocol.dev/get-involved) is the overview for newcomers.
+- [LFDT Discord](https://discord.com/invite/hyperledger) — general questions, interoperability requirements, and development discussion happen in [`#ibc-general`](https://discord.com/channels/905194001349627914/1572915031832531035). It is the best place to reach maintainers.
+- Community calls are monthly and open to anyone; maintainers hold issue triage every two weeks. Times and joining links are posted in the Discord.
+- [CONTRIBUTING.md](CONTRIBUTING.md) covers how to create issues, propose changes, and the process for contributing. Read this page fully before opening an issue or PR. [GOVERNANCE.md](GOVERNANCE.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) cover how decisions are made and what is expected of participants.
+- Visit the [Get involved](https://ibcprotocol.dev/get-involved) page for more info.
 
 ## Releases
 
