@@ -5,7 +5,7 @@
 [![CodeQL](https://github.com/lfdt-ibc/ibc/actions/workflows/codeql.yml/badge.svg)](https://github.com/lfdt-ibc/ibc/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lfdt-ibc/ibc/badge)](https://scorecard.dev/viewer/?uri=github.com/lfdt-ibc/ibc)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/lfdt-ibc/ibc/blob/main/LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.com/invite/hyperledger)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/GRyJTnZuC2)
 [![Version](https://img.shields.io/github/v/tag/lfdt-ibc/ibc?filter=cli/v*&label=version)](https://github.com/lfdt-ibc/ibc/releases)
 [![codecov](https://codecov.io/gh/lfdt-ibc/ibc/graph/badge.svg)](https://codecov.io/gh/lfdt-ibc/ibc)
 
@@ -48,7 +48,7 @@ IBC joined LF Decentralized Trust in November 2026. The announcement, [Advancing
 
 ## Community
 
-- [LFDT Discord](https://discord.com/invite/hyperledger) — general questions, interoperability requirements, and development discussion happen in [`#ibc-general`](https://discord.com/channels/905194001349627914/1572915031832531035). It is the best place to reach maintainers.
+- [IBC on the LFDT Discord](https://discord.gg/GRyJTnZuC2) — general questions, interoperability requirements, and development discussion happen in `#ibc-general`, which this link opens directly. It is the best place to reach maintainers.
 - Community calls are monthly and open to anyone; maintainers hold issue triage every two weeks. Times and joining links are posted in the Discord.
 - [CONTRIBUTING.md](CONTRIBUTING.md) covers how to create issues, propose changes, and the process for contributing. Read this page fully before opening an issue or PR. [GOVERNANCE.md](GOVERNANCE.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) cover how decisions are made and what is expected of participants.
 - Visit the [Get involved](https://ibcprotocol.dev/get-involved) page for more info.
